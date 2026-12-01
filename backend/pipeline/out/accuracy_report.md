@@ -1,6 +1,6 @@
 # 資料準確度稽核報告
-時間：2026-11-30T07:30:43.753110+00:00
-抽樣：6 筆（母體 19 筆附官方來源之上架優惠）
+時間：2026-12-01T00:32:32.171050+00:00
+抽樣：6 筆（母體 17 筆附官方來源之上架優惠）
 
 結果：✅ 一致 6 筆 · ⚠️ 待人工 0 筆 · ❌ 疑似失效 0 筆
 
@@ -9,14 +9,14 @@
   - 來源：https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/store.html
 - ✅ **玉山 Unicard @ 福容大飯店**｜20.0%｜至 2026-12-31｜rate:20.0%、end:2026-12-31
   - 來源：https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8095
-- ✅ **LINE Pay 信用卡 @ 蝦皮購物**｜5.0%｜至 2026-12-31｜rate:5.0%、end:2026-12-31
-  - 來源：https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/store.html
-- ✅ **LINE Pay 信用卡 @ 藏壽司**｜10.0%｜至 2026-12-31｜rate:10.0%、end:2026-12-31
+- ✅ **悍將勇士聯名卡 @ FunNow**｜0.0%（滿千折百）｜至 2026-12-31｜note:滿千折百、end:2026-12-31
+  - 來源：https://cardpromote.taipeifubon.com.tw/promotion/Type?category=A
+- ✅ **LINE Pay 信用卡 @ LOPIA**｜10.0%｜至 2026-12-31｜rate:10.0%、end:2026-12-31
   - 來源：https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/store.html
 - ✅ **玉山銀行信用卡（全卡別） @ 百貨週年慶（指定百貨）**｜0.0%（專屬回饋）｜至 2026-12-31｜note:專屬回饋、end:2026-12-31
   - 來源：https://www.esunbank.com.tw/bank/personal/credit-card/discount/shops
-- ✅ **LINE Pay 信用卡 @ 星巴克**｜5.0%｜至 2026-12-31｜rate:5.0%、end:2026-12-31
-  - 來源：https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/store.html
+- ✅ **滙豐銀行信用卡（全卡別） @ Coupang 酷澎**｜0.0%（現折100）｜至 2026-12-31｜note:現折100、end:2026-12-31
+  - 來源：https://shop.hsbc.com.tw/smartbuy/dept/activity/E002?store_id=P426000&mid=1&bstore_id=P426000
 
 ## 處理原則
 - ❌ 疑似失效 → 人工開來源頁確認，若活動已結束/改版：下架（review/DB 改 status）或更新資料
