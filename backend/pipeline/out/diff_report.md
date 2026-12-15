@@ -1,15 +1,15 @@
 # 每日差異報告
-產出時間：2026-12-14T13:29:22.491611+00:00
+產出時間：2026-12-15T09:04:53.294550+00:00
 
-- 本次爬取連結：19 條（噪音過濾 5／已涵蓋 2）
+- 本次爬取連結：23 條（噪音過濾 9／已涵蓋 1）
 - 已上架優惠：32 筆
 
-## 🆕 新活動（2，待審核）
-- [國泰世華] 蝦皮購物 12月狂購盛典 (12/16~12/31) 單筆滿額最高回饋1,500元刷卡金或等值小樹點(信用卡) 2026/12/15 ~ 2026/12/30 → https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/shopee202612_2.html
+## 🆕 新活動（3，待審核）
+- [國泰世華] CUBE信用卡，美味與回饋上桌！ 每週四外出用餐單筆滿NT$2,000可獲加碼5%小樹點 (信用卡)，單月餐廳消費累積滿NT$20,000可獲加碼10%小樹點 (信用卡) 2026/12/31 ~ 2027/12/30 → https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/dining/202612/cubedining_2027.html
+- [國泰世華] CUBE慶生月Q1活動 CUBE信用卡壽星於生日當月，每項子任務完成一筆消費達$500(含)可集一章，達成三項子任務集滿三章享200點小樹點(信用卡)獎勵 2026/12/31 ~ 2027/03/30 → https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/dining/202701/cube_birthday_2027Q1.html
 - [永豐銀行] 小蜜豐點數活動 → https://bank.sinopac.com/sinopacBT/personal/article/bee-together/list.html
 
-## ♻️ 已涵蓋（2，同銀行×商家已有上架，略過）
-- [國泰世華] PChome 24h購物 刷卡優惠   (12/16~12/31) 單筆滿額最高享6%小樹點(信用卡
+## ♻️ 已涵蓋（1，同銀行×商家已有上架，略過）
 - [滙豐銀行] 每週三  王品集團 餐飲最優 13 %回饋
 
 ## ⚠️ 疑似結束（11，待人工確認下架）
