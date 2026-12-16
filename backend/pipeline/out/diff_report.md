@@ -1,12 +1,13 @@
 # 每日差異報告
-產出時間：2026-12-16T11:34:54.072145+00:00
+產出時間：2026-12-16T20:33:16.652104+00:00
 
-- 本次爬取連結：23 條（噪音過濾 9／已涵蓋 1）
+- 本次爬取連結：24 條（噪音過濾 9／已涵蓋 1）
 - 已上架優惠：32 筆
 
-## 🆕 新活動（3，待審核）
+## 🆕 新活動（4，待審核）
 - [國泰世華] CUBE信用卡，美味與回饋上桌！ 每週四外出用餐單筆滿NT$2,000可獲加碼5%小樹點 (信用卡)，單月餐廳消費累積滿NT$20,000可獲加碼10%小樹點 (信用卡) 2026/12/31 ~ 2027/12/30 → https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/dining/202612/cubedining_2027.html
 - [國泰世華] CUBE慶生月Q1活動 CUBE信用卡壽星於生日當月，每項子任務完成一筆消費達$500(含)可集一章，達成三項子任務集滿三章享200點小樹點(信用卡)獎勵 2026/12/31 ~ 2027/03/30 → https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/dining/202701/cube_birthday_2027Q1.html
+- [玉山銀行] 歲末迎新玉番賞抽獎活動 登錄任刷玉山卡就抽，獎項包含NS2、DYSON吹風機、Marshall喇叭等好禮 了解更多 → https://event.esunbank.com.tw/credit/esunNewYearkuji/index.html
 - [永豐銀行] 小蜜豐點數活動 → https://bank.sinopac.com/sinopacBT/personal/article/bee-together/list.html
 
 ## ♻️ 已涵蓋（1，同銀行×商家已有上架，略過）
