@@ -1,13 +1,14 @@
 # 每日差異報告
-產出時間：2026-12-31T19:14:07.962606+00:00
+產出時間：2027-01-01T06:10:35.453814+00:00
 
-- 本次爬取連結：14 條（噪音過濾 2／已涵蓋 1）
+- 本次爬取連結：17 條（噪音過濾 4／已涵蓋 1）
 - 已上架優惠：32 筆
 
-## 🆕 新活動（3，待審核）
+## 🆕 新活動（4，待審核）
 - [國泰世華] 請稍候... → https://www.cathay-cube.com.tw/cathaybk/personal/event/overview
 - [玉山銀行] 歲末迎新玉番賞抽獎活動 登錄任刷玉山卡就抽，獎項包含NS2、DYSON吹風機、Marshall喇叭等好禮 了解更多 → https://event.esunbank.com.tw/credit/esunNewYearkuji/index.html
 - [滙豐銀行] 每週二  雄獅旅行社 全球訂房單筆分期滿萬 輸入折扣碼現折 1,200 元 → https://shop.hsbc.com.tw/travel/trip/activity/T018?store_id=T1010000&mid=1
+- [永豐銀行] 小蜜豐點數活動 → https://bank.sinopac.com/sinopacBT/personal/article/bee-together/list.html
 
 ## ♻️ 已涵蓋（1，同銀行×商家已有上架，略過）
 - [滙豐銀行] 每週三  王品集團 餐飲最優 8 %回饋
